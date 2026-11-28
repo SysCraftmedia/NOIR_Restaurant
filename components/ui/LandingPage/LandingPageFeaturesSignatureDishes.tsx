@@ -3,7 +3,6 @@
 
 import Image from "next/image";
 
-
 const dishes = [
   {
     name: "Grilled Beef Steak Platter",
@@ -18,7 +17,6 @@ const dishes = [
     image: "/images/noirImages/signatureimg3.jpg",
   },
 ];
-
 
 export default function SignatureDishes() {
   return (
@@ -48,6 +46,7 @@ export default function SignatureDishes() {
                   src={dish.image}
                   alt={dish.name}
                   fill
+                  unoptimized
                   className="object-cover object-center transition-transform duration-700 group-hover:scale-105"
                   sizes="(max-width: 768px) 100vw, 33vw"
                   quality={90}
