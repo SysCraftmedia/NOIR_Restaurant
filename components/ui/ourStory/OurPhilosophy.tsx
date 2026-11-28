@@ -72,7 +72,7 @@ export default function OurPhilosophy() {
             className="relative w-full overflow-hidden rounded-2xl"
           >
             <Image
-              src="/images/noirImages/our-storySection3.jfif"
+              src="/images/noirImages/our-storySection3.jpg"
               alt="Our Philosophy - Chef"
               width={800}
               height={600}
