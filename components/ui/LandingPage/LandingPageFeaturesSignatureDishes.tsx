@@ -1,18 +1,20 @@
 
 "use client";
 
+import Image from "next/image";
+
 const dishes = [
   {
     name: "Grilled Beef Steak Platter",
-    image: "/images/noirImages/signatureimg1.jfif",
+    image: "/images/noirImages/signatureimg1.jpg",
   },
   {
     name: "Royal Indian Mughlai Thali",
-    image: "/images/noirImages/signtaure2img2.jfif",
+    image: "/images/noirImages/signtaure2img2.jpg",
   },
   {
     name: "Fine Dining Gourmet Platter",
-    image: "/images/noirImages/signatureimg3.jfif",
+    image: "/images/noirImages/signatureimg3.jpg",
   },
 ];
 
@@ -40,10 +42,13 @@ export default function SignatureDishes() {
           {dishes.map((dish) => (
             <div key={dish.name} className="flex flex-col items-center group">
               <div className="relative w-full aspect-[4/3] overflow-hidden rounded-2xl shadow-2xl">
-                <img
+                <Image
                   src={dish.image}
                   alt={dish.name}
-                  className="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                  fill
+                  className="object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  quality={90}
                 />
               </div>
 
