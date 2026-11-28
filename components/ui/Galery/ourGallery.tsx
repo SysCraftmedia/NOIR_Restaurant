@@ -43,7 +43,7 @@ const galleryItems: {
     id: 5,
     title: "bbq",
     category: "Dishes",
-    image: "/images/noirImages/signatureimg1.jfif",
+    image: "/images/noirImages/signatureimg1.jpg",
   },
   {
     id: 6,
