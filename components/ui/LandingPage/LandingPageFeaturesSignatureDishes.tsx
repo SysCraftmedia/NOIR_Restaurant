@@ -1,6 +1,5 @@
-"use client";
 
-import Image from "next/image";
+"use client";
 
 const dishes = [
   {
@@ -21,7 +20,6 @@ export default function SignatureDishes() {
   return (
     <section className="w-full bg-[#171514] py-20 md:py-28">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
         <div className="flex items-center justify-center gap-3 sm:gap-5 md:gap-7 mb-14 md:mb-18">
           <div className="flex items-center">
             <div className="h-px w-10 sm:w-16 md:w-28 bg-gradient-to-r from-transparent via-[#D4C4B0]/45 to-[#D4C4B0]/85" />
@@ -38,23 +36,17 @@ export default function SignatureDishes() {
           </div>
         </div>
 
-        
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-6 lg:gap-10">
           {dishes.map((dish) => (
             <div key={dish.name} className="flex flex-col items-center group">
-              
               <div className="relative w-full aspect-[4/3] overflow-hidden rounded-2xl shadow-2xl">
-                <Image
+                <img
                   src={dish.image}
                   alt={dish.name}
-                  fill
-                  className="object-cover object-center transition-transform duration-700 group-hover:scale-105"
-                  sizes="(max-width: 768px) 100vw, 33vw"
-                  quality={90}
+                  className="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
                 />
               </div>
 
-              
               <h3 className="mt-5 text-[16px] sm:text-[17px] md:text-[18px] font-medium tracking-wide text-[#F5F2EB] text-center">
                 {dish.name}
               </h3>
