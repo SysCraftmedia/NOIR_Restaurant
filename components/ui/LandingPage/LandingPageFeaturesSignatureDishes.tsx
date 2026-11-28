@@ -3,6 +3,7 @@
 
 import Image from "next/image";
 
+
 const dishes = [
   {
     name: "Grilled Beef Steak Platter",
@@ -10,13 +11,14 @@ const dishes = [
   },
   {
     name: "Royal Indian Mughlai Thali",
-    image: "/images/noirImages/signtaure2img2.jpg",
+    image: "/images/noirImages/signatureimg2.jpg",
   },
   {
     name: "Fine Dining Gourmet Platter",
     image: "/images/noirImages/signatureimg3.jpg",
   },
 ];
+
 
 export default function SignatureDishes() {
   return (
